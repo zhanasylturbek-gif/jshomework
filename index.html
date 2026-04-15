@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ticket</title>
+</head>
+<body>
+
+<script>
+document.body.style.margin = "0";
+document.body.style.fontFamily = "sans-serif";
+document.body.style.background = "linear-gradient(135deg, #0f172a, #6d28d9)";
+document.body.style.color = "white";
+document.body.style.display = "flex";
+document.body.style.justifyContent = "center";
+document.body.style.alignItems = "center";
+document.body.style.height = "100vh";
+
+const container = document.createElement("div");
+container.style.textAlign = "center";
+
+const title = document.createElement("h1");
+title.innerHTML = `Congrats, <span style="color:#f97316">Jonatan Kristof</span>!<br>Your ticket is ready.`;
+
+const desc = document.createElement("p");
+desc.innerText = "We've emailed your ticket and will send updates before the event.";
+desc.style.opacity = "0.7";
+
+const ticket = document.createElement("div");
+ticket.style.marginTop = "30px";
+ticket.style.padding = "20px";
+ticket.style.width = "320px";
+ticket.style.borderRadius = "15px";
+ticket.style.background = "rgba(255,255,255,0.1)";
+ticket.style.backdropFilter = "blur(10px)";
+ticket.style.textAlign = "left";
+
+const event = document.createElement("h3");
+event.innerText = "🎟 Coding Conf";
+
+const info = document.createElement("p");
+info.innerText = "Jan 31, 2025 / Austin, TX";
+info.style.fontSize = "12px";
+info.style.opacity = "0.7";
+
+const name = document.createElement("h4");
+name.innerText = "Jonatan Kristof";
+
+ticket.append(event, info, name);
+container.append(title, desc, ticket);
+document.body.append(container);
+</script>
+
+</body>
+</html>
